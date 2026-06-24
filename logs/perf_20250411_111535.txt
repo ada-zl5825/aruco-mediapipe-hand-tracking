@@ -1,0 +1,4 @@
+aruco_full: average=0.002274s over 366 samples
+skeleton_full: average=0.019295s over 366 samples
+fusion_full: average=0.000130s over 366 samples
+frame_processing: average=0.022076s over 366 samples

@@ -1,0 +1,17 @@
+%YAML:1.0
+---
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 805.79347585904532, 0., 284.48931355544664, 0.,
+       767.06914290599047, 247.60983928964882, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.38885131824130542, 5.4581192997112487,
+       0.034970188168252113, -0.043795169083175614, -15.131758496510553 ]
+frame_width: 640
+frame_height: 480
+calibration_error: 0.17029385009563314

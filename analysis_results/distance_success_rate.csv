@@ -1,0 +1,10 @@
+Distance,Mode,Success Rate (%)
+0.5m,Aruco,100.0
+0.5m,Fusion,100.0
+0.5m,Mediapipe,100.0
+1.0m,Aruco,100.0
+1.0m,Fusion,100.0
+1.0m,Mediapipe,100.0
+1.5m,Aruco,98.86104783599089
+1.5m,Fusion,99.77220956719817
+1.5m,Mediapipe,54.89749430523918

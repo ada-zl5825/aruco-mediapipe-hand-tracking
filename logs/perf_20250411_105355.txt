@@ -1,0 +1,2 @@
+aruco_full: average=0.010673s over 488 samples
+frame_processing: average=0.015247s over 488 samples
